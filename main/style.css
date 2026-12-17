@@ -73,7 +73,7 @@ html, body {
 }
 
 .bio p {
-  font-size: clamp(1rem, 2vw, 1.8rem); /* Min 1rem, scales with screen size, max 1.8rem */
+  font-size: clamp(1rem, 2vw, 1.6rem); /* Min 1rem, scales with screen size, max 1.8rem */
   line-height: 1; /* Improve readability */;
 }
 
